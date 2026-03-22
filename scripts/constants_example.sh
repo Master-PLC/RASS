@@ -1,0 +1,9 @@
+token=YOUR_HF_TOKEN
+
+DATASET_ROOT='YOUR_DATASET_ROOT'
+MODEL_ROOT='YOUR_MODEL_ROOT'
+
+export OPENAI_API_KEY="sk-..."
+export OPENAI_API_BASE="https://api.openai.com/v1"
+
+export VLLM_WORKER_MULTIPROC_METHOD=spawn
